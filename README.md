@@ -5,6 +5,7 @@ A collection of nifty tips and tricks I learn over time
 - [Introduction](#introduction)
 - [Tips and Tricks](#tips-and-tricks)
     - [VS Code](#vs-code)
+    - [C/C++](#cc)
     - [Miscellaneous](#miscellaneous)
 - [Contributing](#contributing)
 - [License](#license)
@@ -41,4 +42,12 @@ If you're working with large libraries in Python (i.e for me - [`vulkan`](https:
 
 4. Done! Now Pylance should use the pre-computed typings from the `.pyi` file, significantly speeding up (near instantaneuous) linting and analysis for that library.
 
-### 
+## C/C++
+### 1. CMake with Conda Environments
+If you want to use CMake with a Conda environment, you can ensure this by invoking CMake from within the conda environment using the following command:
+
+```bash
+conda run -n your_env_name cmake ..
+```
+
+this is (in my opinion) much easier than having to fiddle around with setting environment variables manually.
