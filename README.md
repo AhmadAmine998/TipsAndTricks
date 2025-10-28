@@ -91,3 +91,9 @@ Breakdown:
 - Use double square brackets `[[...]]` to link to other Wikipedia pages. If the page doesn't exist yet, it will be created as a red link.
 - Use `[[Page Name|custom text]]` to display custom text for a link. For example, `[[Python (programming language)|Python]]` will display as "Python". Note that you may need to name the articles exactly as they appear on Wikipedia for the links to work correctly. An easy fix is to use the Wikipedia search bar to find the exact article name.
 - Use `<ref>...</ref>` tags to add citations for your information. To fill these in, use the citation tool provided by Wikipedia in the visual editor. Use this when your information does not come from existing references or wikipedia articles. ALWAYS CITE YOUR SOURCES!
+
+# Contributing
+Contributions are welcome! If you have a tip or trick that you'd like to share, feel free to open a pull request or issue.
+
+# License
+This repository is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
