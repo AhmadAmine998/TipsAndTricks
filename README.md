@@ -34,11 +34,13 @@ If you're working with large libraries in Python (i.e for me - [`vulkan`](https:
 3. Edit your `settings.json` in VS Code to include the path to the generated `.pyi` file:
    ```json
    {
-       "python.analysis.extraPaths": [
-           "./path/to/generated/stubs"
-       ]
+        "python.analysis.stubPath": "./path/to/generated/stubs",
+        "python.analysis.exclude": [
+            "**/site-packages/annoyingly_large_library/**"
+        ]
    }
    ```
+By doing this, you tell Pylance to use the pre-computed typings from the `.pyi` file instead of analyzing the actual library code every time. If your package is in your project, you may need to adjust the exclude path accordingly. Do note that this method works best for libraries that do not change frequently, as you'll need to regenerate the stubs if the library updates.
 
 4. Done! Now Pylance should use the pre-computed typings from the `.pyi` file, significantly speeding up (near instantaneuous) linting and analysis for that library.
 
