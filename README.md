@@ -51,3 +51,16 @@ conda run -n your_env_name cmake ..
 ```
 
 this is (in my opinion) much easier than having to fiddle around with setting environment variables manually.
+
+## Miscellaneous
+### 1. Contributing to Wikipedia
+If you want to contribute to a Wikipedia article, but not sure how to start, use the following text snippet as a template for your edit summary:
+
+```
+Lorem ipsum dolor ''[[Potentially a Wikipedia Page in the Future]]'' on ipsum lorem ''[[Wikipedia Page|custom text]]'', more lorem ipsum <ref>YOUR CITATION HERE</ref>
+```
+Breakdown:
+- Use double single quotes `''` to italicize text.
+- Use double square brackets `[[...]]` to link to other Wikipedia pages. If the page doesn't exist yet, it will be created as a red link.
+- Use `[[Page Name|custom text]]` to display custom text for a link. For example, `[[Python (programming language)|Python]]` will display as "Python". Note that you may need to name the articles exactly as they appear on Wikipedia for the links to work correctly. An easy fix is to use the Wikipedia search bar to find the exact article name.
+- Use `<ref>...</ref>` tags to add citations for your information. To fill these in, use the citation tool provided by Wikipedia in the visual editor.
